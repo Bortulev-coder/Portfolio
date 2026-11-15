@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs><pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M50 0H0V50" fill="none" stroke="#dce4d3" stroke-width="1"/></pattern><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3 0 6" fill="none" stroke="#2755f5" stroke-width="1.5"/></marker></defs>
+<path fill="#f1f5e9" d="M0 0h1200v800H0z"/><path fill="url(#grid)" d="M0 0h1200v800H0z"/>
+<text x="76" y="105" font-family="Arial,sans-serif" font-size="23" letter-spacing="5" fill="#2755f5">ВЫСШАЯ АЛГЕБРА</text>
+<g stroke="#a8b49d" stroke-width="2"><path d="M170 560H1030M370 190V615"/><path d="m1018 550 12 10-12 10M360 202l10-12 10 12"/></g>
+<path d="M370 560 740 480 930 240 560 320Z" fill="#d7f55c" fill-opacity=".65" stroke="#2755f5" stroke-width="2"/>
+<path d="M370 560V330H600V560Z" fill="none" stroke="#8c9d7b" stroke-width="2" stroke-dasharray="9 9"/>
+<g stroke="#2755f5" stroke-width="5" marker-end="url(#arrow)"><path d="M370 560 740 480"/><path d="M370 560 560 320"/></g>
+<g fill="#1a2745" font-family="Georgia,serif" font-size="29" font-style="italic"><text x="760" y="487">Ae₁</text><text x="526" y="295">Ae₂</text><text x="1017" y="599">x</text><text x="331" y="205">y</text><text x="337" y="590">0</text></g>
+<rect x="76" y="650" width="1048" height="92" rx="22" fill="white"/>
+<text x="110" y="710" font-family="Georgia,serif" font-size="38" fill="#1a2745">det(AB) = det A · det B</text><text x="818" y="706" font-family="Arial,sans-serif" font-size="25" fill="#2755f5">81 вопрос</text>
+</svg>

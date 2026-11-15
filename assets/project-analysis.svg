@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs><pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M50 0H0V50" fill="none" stroke="#dce4f5" stroke-width="1"/></pattern></defs>
+<path fill="#eef3ff" d="M0 0h1200v800H0z"/><path fill="url(#grid)" d="M0 0h1200v800H0z"/>
+<text x="76" y="105" font-family="Arial,sans-serif" font-size="23" letter-spacing="5" fill="#2755f5">МАТЕМАТИЧЕСКИЙ АНАЛИЗ</text>
+<g stroke="#b0bdd6" stroke-width="2"><path d="M110 560H1090M600 185V625"/><path d="m1078 550 12 10-12 10M590 197l10-12 10 12"/></g>
+<path d="M130 541C220 539 275 451 365 350S520 259 600 259 745 249 835 350 980 539 1070 541" fill="none" stroke="#2755f5" stroke-width="7" stroke-linecap="round"/>
+<path d="M130 259H1070" fill="none" stroke="#8c9fc6" stroke-width="2" stroke-dasharray="8 10"/>
+<circle cx="600" cy="259" r="12" fill="#d7f55c" stroke="#2755f5" stroke-width="4"/>
+<g fill="#1a2745" font-family="Georgia,serif"><text x="612" y="591" font-size="25">0</text><text x="558" y="249" font-size="25">1</text><text x="1080" y="602" font-size="25" font-style="italic">x</text></g>
+<rect x="76" y="650" width="1048" height="92" rx="22" fill="white"/>
+<text x="110" y="709" font-family="Georgia,serif" font-size="39" fill="#1a2745">lim</text><text x="112" y="733" font-family="Georgia,serif" font-size="18" fill="#63718d">x → 0</text><text x="191" y="710" font-family="Georgia,serif" font-size="39" fill="#1a2745">sin x / x = 1</text>
+<text x="665" y="706" font-family="Arial,sans-serif" font-size="25" fill="#2755f5">42 вопроса · 84 задачи</text>
+</svg>

@@ -82,6 +82,7 @@
   const setProjectFilter = value => {
     projectFilters.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.projectFilter === value)));
     document.querySelector('#history-projects').hidden = value !== 'history';
+    document.querySelector('#math-projects').hidden = value !== 'math';
     document.querySelector('#other-projects').hidden = value !== 'other';
     queueMotion();
   };
