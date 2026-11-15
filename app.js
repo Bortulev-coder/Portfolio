@@ -80,10 +80,12 @@
   search?.addEventListener('input', filterCourses);
   const projectFilters = [...document.querySelectorAll('[data-project-filter]')];
   const setProjectFilter = value => {
-    projectFilters.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.projectFilter === value)));
-    document.querySelector('#history-projects').hidden = value !== 'history';
-    document.querySelector('#math-projects').hidden = value !== 'math';
-    document.querySelector('#other-projects').hidden = value !== 'other';
+    projectFilters.forEach(button => {
+      const selected = button.dataset.projectFilter === value;
+      button.setAttribute('aria-pressed', String(selected));
+      const panel = document.getElementById(`${button.dataset.projectFilter}-projects`);
+      if (panel) panel.hidden = !selected;
+    });
     queueMotion();
   };
   projectFilters.forEach(button => button.addEventListener('click', () => setProjectFilter(button.dataset.projectFilter)));
